@@ -1,5 +1,4 @@
 # Melany Wolanink
-# Melany Wolanink
 
 ## Sobre Mí
 
@@ -10,4 +9,4 @@ Soy estudiante de programación y me encuentro desarrollando habilidades en Git,
 - Git y GitHub
 - Visual Studio Code
 - Markdown
-- Trabajo con ramas y commitss
+- Trabajo con ramas y commits
